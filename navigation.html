@@ -1,0 +1,61 @@
+<style>
+    @font-face
+    {
+        font-family: topnavfont;
+        src: url("/topnav.ttf");
+    }
+    body, html
+    {
+        font-family: topnavfont;
+    }
+    .topnav
+    {
+        padding: 10px;
+        background-color: #000000;
+        overflow: hidden;
+    }
+    .topnav a
+    {
+        margin-right: 10px;
+        float: left;
+        display: block;
+        color: #ffffff;
+        text-align: center;
+        padding: 7px 15px;
+        border: none;
+        border-radius: 30px;
+        text-decoration: none;
+        font-size: 14px;
+        user-select: none;
+        -webkit-user-select: none;
+        -webkit-user-drag: none;
+        -khtml-user-select: none;
+        -moz-user-select: none;
+        -ms-user-select: none;
+        transition: background-color 0.2s ease-out;
+    }
+    .topnav a:hover
+    {
+        background-color: #ddd;
+        color: black;
+    }
+    .topnav a.active
+    {
+        background-color: rgb(103, 175, 142);
+        color: white;
+    }
+    .topnav .icon
+    {
+        display: none;
+    }
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<div class="topnav" id="navigation">
+<a href="/">Home</a>
+<a href="/projects/catclan/">Cat Clan</a>
+<a href="/projects/dumbfamily/">The Dumb Family</a>
+<a href="/projects/pentagon/">Pentagon Gumtongue</a>
+<a href="javascript:void(0);" class="icon" onclick="myFunction()">
+    <i class="fa fa-bars"></i>
+</a>
+</div>

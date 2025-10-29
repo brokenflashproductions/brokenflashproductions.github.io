@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body, html
+        {
+            height: 100%;
+            margin: 0;
+            font-family: Arial;
+            text-align: center;
+            font-size: 130%;
+            white-space: normal;
+            word-wrap: normal;
+            background-image: url("background.png");
+            background-repeat: repeat;
+            background-size: 50%;
+            overflow-x: hidden;
+            animation: scrollBackground 100s linear infinite;
+        }
+        @keyframes scrollBackground
+        {
+            0%
+            {
+                background-position: 0 0;
+            }
+            100%
+            {
+                background-position: -1920px -1080px;
+            }
+        }
+        .unselectable 
+        {
+            font-family: Arial;
+            font-size: 90%;
+            user-select: none;
+            -webkit-user-select: none;
+            -webkit-user-drag: none;
+            -khtml-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+        }
+        .regulartext 
+        {
+            font-family: Arial;
+            font-size: 90%;
+        }
+        .banner
+        {
+            user-select: none;
+            -webkit-user-select: none;
+            -webkit-user-drag: none;
+            -khtml-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            width: 70%;
+            height: 70%;
+            object-fit: contain;
+            margin-top: 30px;
+        }
+        .character
+        {
+            user-select: none;
+            -webkit-user-select: none;
+            -webkit-user-drag: none;
+            -khtml-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            width: 90%;
+            height: 90%;
+            object-fit: scale-down;
+            margin-left: 0%;
+        }
+        .charactertext
+        {
+            font-family: Arial;
+            font-size: 90%;
+            width: 60%;
+            margin-left: 20%;
+            text-align: center;
+        }
+        .bottomcredit
+        {
+            letter-spacing: 0px;
+            text-align: center;
+            font-family: Arial;
+            font-size: 12px;
+            position: fixed;
+            left: 5px;
+            bottom: 5px;
+        }
+        input[type="submit"]
+        {
+            background-color: rgb(30, 44, 44);
+            color: rgb(255, 255, 255);
+            padding: 15px 30px;
+            border: none;
+            border-radius: 30px;
+            font-size: 16px;
+            font-family: Arial;
+            cursor: pointer;
+            transition: background-color 0.2s ease-out;
+        }
+        input[type="submit"]:hover
+        {
+            background-color: rgb(103, 175, 142);
+        }
+        .topnav
+        {
+            background-color: #000000;
+            overflow: hidden;
+        }
+        .topnav a
+        {
+            float: left;
+            display: block;
+            color: #f2f2f2;
+            text-align: center;
+            padding: 7px 15px;
+            border: none;
+            border-radius: 30px;
+            text-decoration: none;
+            font-size: 14px;
+            user-select: none;
+            -webkit-user-select: none;
+            -webkit-user-drag: none;
+            -khtml-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            transition: background-color 0.2s ease-out;
+        }
+        .topnav a:hover
+        {
+            background-color: #ddd;
+            color: black;
+        }
+        .topnav a.active
+        {
+            background-color: rgb(103, 175, 142);
+            color: white;
+        }
+        .topnav .icon
+        {
+            display: none;
+        }
+    </style>
+    <title>Broken Flash Productions - Dumb Family</title>
+    <link rel="icon" type="image/x-icon" href="/bfpprofile.ico">
+    <meta property="og:title" content="Broken Flash Productions - Dumb Family" />
+    <meta property="og:description" content="Broken Flash Productions is an indie team of people that do cartoons and games." />
+    <meta property="og:image" content="https://brokenflash.ct.ws/brokenflashimage.png" />
+    <meta property="og:url" content="https://brokenflash.ct.ws/projects/dumbfamily/" />
+    <meta property="og:type" content="website" />
+
+    <meta name="twitter:title" content="Broken Flash Productions - Dumb Family">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:description" content="Broken Flash Productions is an indie team of people that do cartoons and games.">
+    <meta name="twitter:image" content="https://brokenflash.ct.ws/brokenflashimage.png">
+</head>
+<body style="background-color:#5f8f8b;", text="white">
+    <div id="navigation"></div>
+    <script>
+      fetch("/navigation.html")
+        .then(res => res.text())
+        .then(data =>
+        {
+          document.getElementById("navigation").innerHTML = data;
+        });
+    </script>
+    <img src="logo.png" class="banner"></img>
+    <h1 class="unselectable">Comming soon!</h1>
+    <h1 class="unselectable">&nbsp;</h1>
+    <h1 class="regulartext" style="width: 60%; margin-left: 20%; text-align: center;">Pentagon Gumtongue, follows an orange Pentagon who is enslaved by an evil marketing genius. They torture Pentagon, using the infinite tongue to sell as gum. It is up to you to break out of the evil Dr. Squircle's prison and beat him!<br><br>However Squircle knew Pentagon empowers some sick attack moves. So the challenge is to beat his 9 layers of security, where squares, circles and triangles roam and guard against you.<br><br>Whatever the circumstance is: collect gummy bears, kill whatever dares to attack, and enter magical mystery goo to progress. It is time to break out, as no one is coming to help.</h1>
+    <h1 class="unselectable">&nbsp;</h1>
+    <img src="chr_pentagon.png" class="character"></img>
+    <h1 class="charactertext">PENTAGON<br><br>No remorse for many things; the defient way to create a killing machine. Anything with less sides is an enemy and everything with 5 or more sides has potential.</h1>
+    <img src="chr_squircle.png" class="character"></img>
+    <h1 class="charactertext">DOCTOR SQUIRCLE<br><br>Not so different to Pentagon, other than being a sociopath cheapskate. Will cut a limb off for $2 (previous statement is a metaphor do not attempt to bribe Squircle or perform such acts).</h1>
+    <img src="chr_enemyALL.png" class="character"></img>
+    <h1 class="charactertext">ENEMIES<br><br>What is easy to find but hard to get rid of. They look alike but think like opposites, so be careful to trust no one.</h1>
+    <h1 class="unselectable">&nbsp;</h1>
+    <h1 class="regulartext" style="width: 60%; margin-left: 20%; text-align: center;">Game created by targetbuldoser. Hosted on "itch.io".</h1>
+    <h1 class="unselectable">&nbsp;</h1>
+</body>
+</html>

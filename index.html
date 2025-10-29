@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body, html
+        {
+            height: 100%;
+            margin: 0;
+            font-family: Arial;
+            text-align: center;
+        }
+        .regulartext 
+        {
+            font-family: Arial;
+            font-size: 90%;
+        }
+        .unselectable 
+        {
+            font-family: Arial;
+            user-select: none;
+            -webkit-user-select: none;
+            -webkit-user-drag: none;
+            -khtml-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+        }
+        .banner
+        {
+            user-select: none;
+            -webkit-user-select: none;
+            -webkit-user-drag: none;
+            -khtml-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            width: 70%;
+            height: 70%;
+            object-fit: contain;
+        }
+        .character
+        {
+            user-select: none;
+            -webkit-user-select: none;
+            -webkit-user-drag: none;
+            -khtml-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            width: 50%;
+            height: 50%;
+            object-fit: scale-down;
+            margin-left: 0%;
+        }
+        .bottomcredit
+        {
+            font-family: Arial;
+            font-size: 12px;
+            position: fixed;
+            left: 5px;
+            bottom: 5px;
+        }
+        input[type="submit"]
+        {
+            background-color: rgb(30, 44, 44);
+            color: rgb(255, 255, 255);
+            padding: 15px 30px;
+            border: none;
+            border-radius: 30px;
+            font-size: 16px;
+            font-family: Arial;
+            cursor: pointer;
+            transition: background-color 0.2s ease-out;
+        }
+        input[type="submit"]:hover
+        {
+            background-color: rgb(103, 175, 142);
+        }
+    </style>
+    <title>Broken Flash Productions</title>
+    <link rel="icon" type="image/x-icon" href="/bfpprofile.ico">
+    <meta property="og:title" content="Broken Flash Productions - Main Page" />
+    <meta property="og:description" content="Broken Flash Productions is an indie team of people that do cartoons and games." />
+    <meta property="og:image" content="https://brokenflash.ct.ws/brokenflashimage.png" />
+    <meta property="og:url" content="https://brokenflash.ct.ws" />
+    <meta property="og:type" content="website" />
+
+    <meta name="twitter:title" content="Broken Flash Productions - Main Page">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:description" content="Broken Flash Productions is an indie team of people that do cartoons and games.">
+    <meta name="twitter:image" content="https://brokenflash.ct.ws/brokenflashimage.png">
+</head>
+<body style="background-color:grey;", text="white">
+    <div id="navigation"></div>
+    <script>
+      fetch("/navigation.html")
+        .then(res => res.text())
+        .then(data =>
+        {
+          document.getElementById("navigation").innerHTML = data;
+        });
+    </script></div>
+    <img src="banner.png" class="banner">
+    <h10 class="unselectable">&nbsp;</h10>
+    <h1 class="regulartext" style="width: 60%; margin-left: 20%; font-size: 120%;">Broken Flash Productions is an indie team of people that do funny cartoons and games. Stick around for new cool projects that we release! Check out the tab at the top for our current projects and other rad stuff.</h1>
+    <h1 class="unselectable">&nbsp;</h1>
+    <h1 class="unselectable">&nbsp;</h1>
+    <h1 class="unselectable">&nbsp;</h1>
+    <img src="/flashy1.png" class="character"></img>
+    <h1 class="unselectable">&nbsp;</h1>
+    <form action="https://www.youtube.com/@brokenflashproductions">
+        <input type="submit" value="YouTube"/>
+    </form>
+    <h10 class="unselectable">&nbsp;</h10>
+    <form action="https://x.com/brokenflashprod">
+        <input type="submit" value="Twitter"/>
+    </form>
+    <h10 class="unselectable">&nbsp;</h10>
+    <form action="https://brokenflashprod.newgrounds.com/">
+        <input type="submit" value="NewGrounds"/>
+    </form>
+    <h10 class="unselectable">&nbsp;</h10>
+    <form action="https://bsky.app/profile/brokenflashprod.bsky.social">
+        <input type="submit" value="Blue Sky"/>
+    </form>
+    <h10 class="regulartext"></h10>
+    <h1 class="unselectable">&nbsp;</h1>
+    <h1 class="unselectable">&nbsp;</h1>
+    <h10 class="regulartext">Broken Flash Productions owned by targetbuldoser and PawKone.<br>Contact: brokenflashproductions@gmail.com</h10>
+    <h1 class="unselectable">&nbsp;</h1>
+    <img src="/flashy2.png" class="unselectable"></img>
+    <h1 class="unselectable">&nbsp;</h1>
+</body>
+</html>

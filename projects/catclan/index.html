@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body, html
+        {
+            height: 100%;
+            margin: 0;
+            font-family: Arial;
+            text-align: center;
+            font-size: 80%;
+            font-kerning: normal;
+            white-space: normal;
+            word-wrap: normal;
+            background-image: url("background.png");
+            background-repeat: repeat;
+            background-size: 15%;
+            overflow-x: hidden;
+        }
+        .unselectable 
+        {
+            font-family: Arial;
+            user-select: none;
+            -webkit-user-select: none;
+            -webkit-user-drag: none;
+            -khtml-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+        }
+        .regularfont 
+        {
+            font-family: Arial;
+        }
+        .banner
+        {
+            user-select: none;
+            -webkit-user-select: none;
+            -webkit-user-drag: none;
+            -khtml-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            width: 50%;
+            height: 50%;
+            object-fit: contain;
+            margin-top: 50px;
+        }
+        .character
+        {
+            user-select: none;
+            -webkit-user-select: none;
+            -webkit-user-drag: none;
+            -khtml-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            width: 90%;
+            height: 90%;
+            object-fit: scale-down;
+            margin-left: 0%;
+        }
+        .charactertext
+        {
+            font-family: Arial;
+            width: 50%;
+            margin-left: 25%;
+            text-align: center;
+        }
+        .bottomcredit
+        {
+            letter-spacing: 0px;
+            text-align: center;
+            font-family: Arial;
+            font-size: 12px;
+            position: fixed;
+            left: 5px;
+            bottom: 5px;
+        }
+        input[type="submit"]
+        {
+            background-color: rgb(30, 44, 44);
+            color: rgb(255, 255, 255);
+            padding: 15px 30px;
+            border: none;
+            border-radius: 30px;
+            font-size: 16px;
+            font-family: Arial;
+            cursor: pointer;
+            transition: background-color 0.2s ease-out;
+        }
+        input[type="submit"]:hover
+        {
+            background-color: rgb(103, 175, 142);
+        }
+        .topnav
+        {
+            background-color: #000000;
+            overflow: hidden;
+        }
+        .topnav a
+        {
+            float: left;
+            display: block;
+            color: #f2f2f2;
+            text-align: center;
+            padding: 7px 15px;
+            border: none;
+            border-radius: 30px;
+            text-decoration: none;
+            font-size: 14px;
+            user-select: none;
+            -webkit-user-select: none;
+            -webkit-user-drag: none;
+            -khtml-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            transition: background-color 0.2s ease-out;
+        }
+        .topnav a:hover
+        {
+            background-color: #ddd;
+            color: black;
+        }
+        .topnav a.active
+        {
+            background-color: rgb(103, 175, 142);
+            color: white;
+        }
+        .topnav .icon
+        {
+            display: none;
+        }
+    </style>
+    <title>Broken Flash Productions - Cat Clan</title>
+    <link rel="icon" type="image/x-icon" href="/bfpprofile.ico">
+    <meta property="og:title" content="Broken Flash Productions - Cat Clan" />
+    <meta property="og:description" content="Broken Flash Productions is an indie team of people that do cartoons and games." />
+    <meta property="og:image" content="https://brokenflash.ct.ws/brokenflashimage.png" />
+    <meta property="og:url" content="https://brokenflash.ct.ws/projects/catclan/" />
+    <meta property="og:type" content="website" />
+
+    <meta name="twitter:title" content="Broken Flash Productions - Cat Clan">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:description" content="Broken Flash Productions is an indie team of people that do cartoons and games.">
+    <meta name="twitter:image" content="https://brokenflash.ct.ws/brokenflashimage.png">
+</head>
+<body style="background-color:black;", text="white">
+    <div id="navigation"></div>
+    <script>
+      fetch("/navigation.html")
+        .then(res => res.text())
+        .then(data =>
+        {
+            document.getElementById("navigation").innerHTML = data;
+        });
+    </script>
+    <img src="logo.png" class="banner"></img>
+    <h1 class="unselectable">&nbsp;</h1>
+    <h1 class="unselectable">Coming soon!</h1>
+    <h1 class="unselectable">&nbsp;</h1>
+    <h1 class="unselectable">&nbsp;</h1>
+    <h1 class="unselectable">&nbsp;</h1>
+    <h1 class="unselectable">&nbsp;</h1>
+    <h1 class="regularfont" style="width: 60%; margin-left: 20%; text-align: center;">Cat Clan is a show which follows 4 idiot cats who always get in trouble for the dumbest of reasons. Like this one time when they were chased by evil over-sized milkshakes. Or, that time when everyone thought that their friend turned into a fish! Well they do get into a lot of pickles, so what's better than watch them struggle at being socially acceptable? (rethorical question answer not required)<br><br>Well then. Let's take a look at who we are dealing with:</h1>
+    <img src="chr_ginger.png" class="character"></img>
+    <h1 class="charactertext">GINGER<br><br>The bold, idiotic ginger that always manages to get his friends stuck in fuck-ass places and situations. He plays the guitar very well, and is shit at driving (but will tell you otherwise).<br><br>Voice acted by targetbuldoser.</h1>
+    <img src="chr_inky.png" class="character"></img>
+    <h1 class="charactertext">INKY<br><br>The one to put Ginger into place when things get too much. He is good at being a nerd, and doubts that Ginger is his brother sometimes.<br><br>Voice acted by PawKone.</h1>
+    <img src="chr_lilo.png" class="character"></img>
+    <h1 class="charactertext">LILO<br><br>The most secretive one. That is why some people think he is a woman. Others think he is mute. He enjoys Hatsune Miku and the rest is a mystery.<br><br>Voice acted by Lanker455.</h1>
+    <img src="chr_grey.png" class="character"></img>
+    <h1 class="charactertext">GREY<br><br>The oldest one (and the fattest). He is good at stuffing his face, and enjoys cooking sometimes. However most of the time a frozen hot dog will do the job for him.<br><br>Voice acted by JulianneTheMaskedMoron.</h1>
+    <h1 class="unselectable">&nbsp;</h1>
+    <h1 class="regularfont" style="width: 60%; margin-left: 20%; text-align: center;">Show created and directed by targetbuldoser.<br>Streamed on YouTube and NewGrounds exclusively.</h1>
+    <h1 class="unselectable">&nbsp;</h1>
+</body>
+</html>
